@@ -1,85 +1,89 @@
 
-<h1 align="center"> Hey there, I'm Yashvanthika! 👋 </h1>
+<div align="center">
 
-<h3 align="center">
-  AI & Machine Learning Enthusiast | Python Developer
-</h3>
+# ✦ YASHVANTHIKA G
+
+### `AI / ML ENTHUSIAST` · `PYTHON DEVELOPER`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+the+World+of+AI;Building+Machine+Learning+Projects;Understanding+How+LLMs+Work;Learning+%E2%80%A2+Building+%E2%80%A2+Growing" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github)](https://github.com/ypri2813-yashu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yashvanthika-ganeshkumar-386981374/)
+
+</div>
+
+---
+
+## ◈ 01 — WHO AM I?
+
+```python
+class AI_Engineer_In_Progress:
+    def __init__(self):
+        self.name = "Yashvanthika"
+        self.focus = ["Machine Learning", "NLP", "Deep Learning"]
+        self.language = ["Python", "Java", "SQL"]
+        self.current_goal = "Building intelligent systems"
+
+    def mindset(self):
+        return "Understand the logic. Build from scratch."
+```
+
+I enjoy understanding the mathematics and logic behind intelligent systems, experimenting with algorithms, and turning concepts into working projects.
+
+---
+
+## ◈ 02 — TECHNICAL ARSENAL
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Learning+NLP+%26+Deep+Learning;Turning+Ideas+Into+Intelligent+Solutions" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql,fastapi,react,html,css,js,git,github,vscode,tensorflow&perline=6" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-Training-blue?style=flat-square&logo=scikitlearn"/>
+<img src="https://img.shields.io/badge/NUMPY-Computing-013243?style=flat-square&logo=numpy"/>
+<img src="https://img.shields.io/badge/PANDAS-Data%20Analysis-150458?style=flat-square&logo=pandas"/>
 </p>
 
 ---
 
-### ✨ About Me
+## ◈ 03 — PROJECTS THAT I'VE BUILT
 
-- 🎓 Artificial Intelligence and Data Science Student
-- 🤖 Passionate about Machine Learning and NLP
-- 🧠 Exploring Deep Learning and LLMs
-- 💻 Building practical AI/ML projects
-- 🚀 Aspiring AI/ML Engineer
-- 🌱 Always learning, building and improving!
-
----
-
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,js,react,fastapi,git,github,vscode,tensorflow" />
-</p>
+| Project | What it does |
+|:---|:---|
+| 🤖 PrepLens AI | ML-powered placement preparation |
+| 🔐 Family Vault | Family document management system |
+| 🧠 NLP Experiments | Sentiment analysis and text similarity |
+| 🎬 CineMatch | Movie recommendation using TF-IDF |
 
 ---
 
-### 💡 Areas of Interest
+## ◈ 04 — GITHUB OVERVIEW
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine_Learning-0A192F?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NLP-142D4E?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Deep_Learning-164E63?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMs-1D4ED8?style=for-the-badge&logo=openai&logoColor=white"/>
-</p>
+<div align="center">
 
----
+<img width="60%" src="https://github-readme-stats.vercel.app/api?username=ypri2813-yashu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-### 🚀 Featured Projects
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ypri2813-yashu&layout=compact&theme=tokyonight&hide_border=true" />
 
-| Project | Description |
-|---|---|
-| PrepLens AI | ML-based placement preparation tool |
-| Family Vault | Family document management application |
-| NLP Projects | Sentiment analysis and text similarity |
-| CineMatch | Movie recommendation using TF-IDF |
+</div>
 
 ---
 
-### 📊 GitHub Statistics
+## ◈ 05 — CURRENTLY EXPLORING
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ypri2813-yashu&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ypri2813-yashu&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ypri2813-yashu&theme=tokyonight&hide_border=true" />
-</p>
+- Transformer Architecture & Attention Mechanisms
+- Large Language Models (LLMs)
+- Deep Learning from fundamentals
+- Machine Learning research and applications
 
 ---
 
-### 🌐 Connect With Me
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yashvanthika-ganeshkumar-386981374/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/ypri2813-yashu">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+### ✧ THINK DEEP. BUILD SMART. KEEP EXPLORING. ✧
 
-<h3 align="center">
-  💙 "Learning Today, Building Tomorrow."
-</h3>
+**Thanks for visiting my little corner of GitHub!**
 
-<p align="center">
-  <i>Thanks for visiting my profile! ✨</i>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=100&section=footer" />
+
+</div>
